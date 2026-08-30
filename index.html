@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Indie Bookstore — discover thoughtful books from independent authors and publishers.">
+  <title>Indie Bookstore</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<script src="script.js"></script>
+<body>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="#home" class="logo">Indie<span>Books</span></a>
+
+      <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+        ☰
+      </button>
+
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#books">Books</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Independent stories. Thoughtful reading.</p>
+        <h1>Find your next<br><em>favorite book.</em></h1>
+        <p class="hero-text">
+          Discover carefully selected books from independent authors
+          and small publishers.
+        </p>
+        <a href="#books" class="btn">Explore Books</a>
+      </div>
+    </section>
+
+    <section id="books" class="books-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Our collection</p>
+          <h2>Books worth discovering</h2>
+        </div>
+        <p class="section-description">
+          A small, thoughtful collection for curious readers.
+        </p>
+      </div>
+
+      <div id="book-list" class="book-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="about-content">
+        <p class="eyebrow">About the bookstore</p>
+        <h2>Books with a little more soul.</h2>
+        <p>
+          We believe independent books deserve a place on every reader's
+          shelf. Our bookstore celebrates original voices, meaningful
+          stories and publishers who care about what they put into the world.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+  <div class="contact-content">
+    <p class="eyebrow">GET IN TOUCH</p>
+    <h2>Let's talk about books.</h2>
+    <p>
+      Have a question, recommendation, or just want to say hello?
+      We'd love to hear from you.
+    </p>
+
+    <form class="contact-form">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+        <span id="name-error" class="error-message"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+        <span id="email-error" class="error-message"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <span id="message-error" class="error-message"></span>
+      </div>
+
+      <button type="submit" class="submit-btn">Send Message</button>
+
+      <p class="form-status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2024 Indie Bookstore. All rights reserved.</p>
+  </footer>
